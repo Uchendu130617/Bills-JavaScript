@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Total Bill</title>
+    <!-- <script src="variables.js"></script> -->
+</head>
+<body>
+    <h1>Snacks Summation</h1>
+
+    <p>Create three variables using pizza, burger and drink at $5, $7 and $2 each.</p>
+    <p>Ask the customer how many quantities he need in each of them and calculate the total bill. </p>
+
+       <script>
+        let pizza = 5;
+        let burger = 4;
+        let drink = 3;
+
+        const pizzaprice = 5;
+        const burgerprice = 7;
+        const drinkprice = 2;
+
+        let pizzaCount = prompt("How many pizzas do you want? ");
+        let burgerCount = prompt("How many burgers do you want? ");
+        let drinkCount = prompt("How many drinks do you want? ");
+
+        let totalpizzaCost = pizzaprice * pizzaCount;
+        let totalburgerCost = burgerprice * burgerCount;
+        let totaldrinkCost = drinkprice * drinkCount;
+
+        let totalBill = totalpizzaCost + totalburgerCost + totaldrinkCost;
+        
+        prompt()
+        alert(`Your totalBill is ${totalBill}`);
+        alert()
+        
+       </script>
+</body>
+</html>

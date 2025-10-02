@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete BILL</title>
+</head>
+<body>
+    <h1>Metamile Vendor Shop</h1>
+
+    <p>The metamile vendor shop sells a pizza for $5, a burger at $7 and a drink at $2.</p>
+    <script>
+
+        const pizzasliceprice = 5;
+        const burgerprice = 7;
+        const drinkprice = 2;
+
+        let pizzasliceCount = prompt("How many pizzaslice do you want? ");
+        let burgerCount = prompt("How many burger do you want? ");
+        let drinkCount = prompt("How many drinks do you want? ");
+
+       
+        let totalpizzasliceCost = pizzasliceCount * pizzasliceprice;
+        let totalburgerCost = burgerCount * burgerprice;
+        let totaldrinkCost = drinkCount * drinkprice;
+
+        let totalBill = totalpizzasliceCost + totalburgerCost + totaldrinkCost;
+        
+        alert(`Your total bill is ${totalBill}`);
+
+        if (totalBill > 30) {
+           totalBill = totalBill - (10/100 * totalBill)
+        } 
+        
+        alert("congratulations you have 10% discount");
+        console.log(`congratulations you have 10% discount`);
+
+
+        alert(`Your total Bill is ${totalBill}`);
+        
+    </script>
+
+</body>
+</html>

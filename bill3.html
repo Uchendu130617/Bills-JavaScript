@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Document</title>
+</head>
+<body>
+   <h1>Bills Summary</h1>
+
+   <p>Calculate the total bill of each individuals</p>
+
+<script>
+   const pizzaslicePrice = 5;
+   const burgerPrice = 7;
+   const drinkPrice = 2;
+
+let pizzasliceCount = prompt("How many pizzaSlice do you want?" );
+let burgerCount = prompt("How many burger do you want?" );
+let drinkCount = prompt("How many drinks do you want?" );
+
+let totalpizzasliceCost = pizzasliceCount * pizzaslicePrice;
+let totalburgerCost = burgerCount * burgerPrice; 
+let totaldrinkCost = drinkCount * drinkPrice;
+
+let totalBill = totalpizzasliceCost + totalburgerCost + totaldrinkCost;
+
+  
+  alert(`Your totalBill is ${totalBill}`);
+
+ if (totalBill > 30){
+    totalBill = totalBill - (10/100 * totalBill)
+ }
+
+   alert(`Congratulations you have 10% discount`);
+   console.log(`10% discount`);
+
+    alert(`Your totalBill is ${totalBill}`);
+    console.log(`Your totalBill is ${totaBill}`);
+
+ 
+ 
+</script>
+</body>
+</html>
+
