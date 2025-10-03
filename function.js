@@ -29,27 +29,27 @@ let surName = "Uche"
 // greet()
 // greet()
 
-let greet = (name)=>{
-    // console.log("Kalu")
+// let greet = (name)=>{
+//     // console.log("Kalu")
 
-    console.log(`How far, ${name}`)
-}
+//     console.log(`How far, ${name}`)
+// }
 
-// // greet("Kalu")
-// greet(`${userName} ${surName}`)
-// // greet("${userName} ${surName}" )
+// // // greet("Kalu")
+// // greet(`${userName} ${surName}`)
+// // // greet("${userName} ${surName}" )
 
-let add = (a, b)=>{
-    console.log(a + b)
-}
+// let add = (a, b)=>{
+//     console.log(a + b)
+// }
 
-let a = add(7, 9) + add(2, 3)
-console.log(a)
+// let a = add(7, 9) + add(2, 3)
+// console.log(a)
 
-let add2 = (a, b)=>{
-    return a + b
-}
+// let add2 = (a, b)=>{
+//     return a + b
+// }
 
-let x = add2(7, 9) + add2(2, 3)
+// let x = add2(7, 9) + add2(2, 3)
 
-console.log(x)
+// console.log(x)
